@@ -1,0 +1,106 @@
+/* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Container for the whole Todo App */
+.todo-app-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* TodoInput Styles */
+.todo-input-form {
+  display: flex;
+  gap: 10px; /* Space between input and button */
+  margin-bottom: 20px;
+}
+
+.todo-input-form input[type="text"] {
+  flex: 1; /* Allows the input to take available space */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.todo-input-form input[type="text"]:focus {
+  outline: none;
+  border-color: #007bff; /* Highlight on focus */
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.todo-input-form button {
+  padding: 10px 15px;
+  background-color: #007bff; /* Blue add button */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.todo-input-form button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* TodoList Styles */
+.todo-list-ul {
+  list-style: none; /* Remove default bullet points */
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.todo-list-item:last-child {
+  margin-bottom: 0; /* No margin for the last item */
+}
+
+.todo-text {
+  cursor: pointer;
+  font-size: 16px;
+  flex: 1; /* Allows text to take available space before button */
+  word-break: break-word; /* Prevents long words from overflowing */
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-list-item button {
+  padding: 8px 12px;
+  background-color: #dc3545; /* Red delete button */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+  margin-left: 10px; /* Space between text and button */
+}
+
+.todo-list-item button:hover {
+  background-color: #c82333; /* Darker red on hover */
+}
